@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>產品詳情 | Pawshion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="Pawshion Logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">公司簡介</a></li>
+                <li><a href="seasonal.html">季節限定</a></li>
+                <li><a href="dogs.html">狗狗服飾</a></li>
+                <li><a href="cats.html">貓咪服飾</a></li>
+                <li><a href="accessories.html">配件</a></li>
+                <li><a href="leashes.html">牽繩</a></li>
+                <li><a href="others.html">其它寵物相關</a></li>
+                <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="product-detail-container">
+        <section style="margin-top: 100px; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+            <div class="product-img" style="height: auto; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow);">
+                <img id="p-img" src="" alt="產品圖片" style="width: 100%; height: auto; display: block;">
+            </div>
+            <div class="product-info-detail">
+                <h1 id="p-name" style="font-size: 3rem; margin-bottom: 1rem;">產品名稱</h1>
+                <p id="p-price" style="font-size: 2rem; color: var(--primary-dark); font-weight: 700; margin-bottom: 2rem;">NT$ 0</p>
+                <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #eee;">
+                    <h3 style="margin-bottom: 1rem;">商品描述</h3>
+                    <p id="p-desc" style="color: var(--text-light); line-height: 1.8;">載入中...</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="margin-bottom: 1rem;">選擇規格</h3>
+                    <div style="display: flex; gap: 1rem;">
+                        <span style="padding: 0.5rem 1.5rem; border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">S</span>
+                        <span style="padding: 0.5rem 1.5rem; border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">M</span>
+                        <span style="padding: 0.5rem 1.5rem; border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">L</span>
+                    </div>
+                </div>
+                <button class="btn" style="width: 100%;">加入購物車</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>關於 Pawshion</h4>
+                <p>我們致力於將時尚與舒適完美結合，為每一位毛孩提供最好的呵護。</p>
+            </div>
+            <div class="footer-section">
+                <h4>快速連結</h4>
+                <ul>
+                    <li><a href="dogs.html">狗狗專區</a></li>
+                    <li><a href="cats.html">貓咪專區</a></li>
+                    <li><a href="seasonal.html">季節限定</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>客服中心</h4>
+                <ul>
+                    <li><a href="contact.html">聯絡我們</a></li>
+                    <li><a href="#">退換貨政策</a></li>
+                    <li><a href="#">常見問題</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>關注我們</h4>
+                <p>Instagram | Facebook</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pawshion Pet Boutique. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
